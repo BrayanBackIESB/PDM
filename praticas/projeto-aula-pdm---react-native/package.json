@@ -1,0 +1,26 @@
+{
+  "name": "atividade-continua-a-jornada",
+  "version": "1.0.0",
+  "description": "atividade-pdm",
+  "license": "ISC",
+  "author": "Brayan",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "@expo/vector-icons": "^15.0.3",
+    "@react-native-community/datetimepicker": "8.6.0",
+    "@react-navigation/bottom-tabs": "7.4.2",
+    "@react-navigation/native": "7.2.3",
+    "@react-navigation/native-stack": "7.3.2",
+    "expo-font": "~55.0.7",
+    "expo-status-bar": "~55.0.6",
+    "react": "19.2.0",
+    "react-native": "0.83.6",
+    "react-native-paper": "4.9.2",
+    "react-native-safe-area-context": "~5.6.0",
+    "react-native-screens": "~4.23.0"
+  }
+}
